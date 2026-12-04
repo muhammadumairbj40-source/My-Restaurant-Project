@@ -1,0 +1,8 @@
+{
+  "name": "ember-and-salt",
+  "version": "1.0.0",
+  "description": "Restaurant website with online ordering, customer accounts and a manager dashboard",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2" }
+}
